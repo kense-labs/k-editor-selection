@@ -1,6 +1,6 @@
 package {
     name = "editor_selection"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1262 K 多光标选区 (用户界面 / 文本编辑器)"
