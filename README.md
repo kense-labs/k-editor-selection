@@ -1,6 +1,6 @@
 # k-editor-selection
 
-K1262 · 多光标选区 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1262 · 多光标选区 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 多光标选区规范化与重叠合并引擎，将主副选区按文档长度边界校验并合并相交区间，防止越界偏移。
 
@@ -11,7 +11,7 @@ K1262 · 多光标选区 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import editor_selection;`：
 
 ```sh
-k add kense-labs/k-editor-selection --version "^0.1.0"
+k add kense-labs/k-editor-selection --version "^0.1.1"
 k lock
 k audit
 ```
