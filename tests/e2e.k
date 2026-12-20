@@ -11,5 +11,8 @@ fn main() {
 
     let sep = editor_selection::select_range(20, 2, 5, 10, 14);
     assert(sep.ok && !sep.merged && sep.count == 2 && sep.total_chars == 7);
+    assert(editor_selection::selection_diagnostic(0) == "ok");
+    assert(editor_selection::selection_diagnostic(1) == "selection_out_of_document");
+    assert(editor_selection::selection_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
