@@ -11,14 +11,14 @@ struct SelectionResult {
     total_chars: i64  = 0,
 }
 
-fn selection_diagnostic(rc: i64) -> const u8[:] {
+inline fn selection_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "selection_out_of_document"; }
     return "unknown_error";
 }
 
-fn select_range(doc_len: i64, s1: i64, e1: i64, s2: i64, e2: i64) -> SelectionResult {
-    if doc_len < 0 || s1 < 0 || e1 < 0 || s2 < 0 || e2 < 0 || s1 > doc_len || e1 > doc_len || s2 > doc_len || e2 > doc_len {
+inline fn select_range(doc_len: i64, s1: i64, e1: i64, s2: i64, e2: i64) -> SelectionResult {
+    if (doc_len | s1 | e1 | s2 | e2) < 0 || s1 > doc_len || e1 > doc_len || s2 > doc_len || e2 > doc_len {
         return SelectionResult { ok: false, rc: 1, .. };
     }
     let a0 = editor_selection_core::min_i64(s1, e1);
